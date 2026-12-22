@@ -1,0 +1,13 @@
+dialog.labDialog{width:min(1020px,96vw);max-height:95dvh;padding:22px;overscroll-behavior:contain}
+.labDialog h3{font:600 1.36rem Georgia,serif;margin:15px 0 8px}
+.labDialog small{color:#496559;line-height:1.48}
+.labGrid{display:grid;grid-template-columns:minmax(0,1.22fr) minmax(290px,1fr);gap:25px;margin-top:17px;align-items:start}
+.labBoard{position:relative;display:grid;grid-template:repeat(8,minmax(0,1fr))/repeat(8,minmax(0,1fr));width:100%;max-width:67vh;aspect-ratio:1;overflow:hidden;border-radius:7px;margin:auto}
+.labBoard .labSq{margin:0;padding:0;border:0;display:grid;position:relative;place-items:center;width:100%;height:100%;min-height:0;min-width:0;border-radius:0;background:#f3ead5;opacity:1;color:#28544a;touch-action:manipulation}
+.labBoard .shade{background:#83aca0}.labBoard .recent{background:#ead887}.labBoard .selected{background:#ffbd55}.labBoard .valid:after,.labBoard .ring:after{content:'';width:27%;aspect-ratio:1;position:absolute;pointer-events:none;background:#20493870;border-radius:50%}.labBoard .ring:after{width:90%;background:none;border:4px solid #b2542e}
+.labBoard .labSq svg.piece{position:static;width:84%;height:84%;pointer-events:none}.labSq i,.labSq em{font:600 10px/1 system-ui;position:absolute}.labSq i{bottom:1px;right:2px}.labSq em{top:2px;left:2px}
+.labNote{padding:14px;border-radius:10px;background:#edf5ee;margin:12px 0;line-height:1.5;white-space:pre-line}
+.labInfo{line-height:1.55}.labInfo p{margin:9px 0}.labHistory p{margin:5px 0;font-weight:600;font-size:.92rem}.labHistory,.labInfo details{margin:12px 0}.labInfo details{padding:10px;background:#faf7f0;border-radius:10px}.labList{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(245px,100%),1fr));gap:10px;margin:10px 0 18px}.labChoice{text-align:left;display:grid;gap:5px;padding:15px;border:1px solid #b6d0c5;background:#f4f8f4;color:#124e3f;border-radius:12px;cursor:pointer;font:inherit}.labChoice:hover{background:#e0f1e9}.labMeta{color:#13694f;font-size:.86rem;font-weight:700}.labInfo .btn{margin:3px 0}
+@media(max-width:730px){.labGrid{grid-template-columns:1fr;gap:5px}.labBoard{max-width:min(48vh,430px)}dialog.labDialog{padding:13px}.labDialog h2{font-size:1.24rem}.labInfo h3{margin:6px 0}.labInfo{font-size:.91rem}.labInfo p{margin:4px 0}.labInfo .labHistory{margin:5px 0}.labNote{padding:9px;margin:6px 0}}
+
+.labReplay{border:1px solid #c5d8d0;border-radius:12px;padding:12px;margin:10px 0}.labReplay p{font-size:.92rem}.labReplay .row{gap:5px}

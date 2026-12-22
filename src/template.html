@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#116b55">
+<title>Tempo — Chess Coach</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<header><div class="wrap bar" id="header"></div></header>
+<section class="wrap gateway" aria-label="Import games and train">
+<div><strong>Import Chess.com games</strong><small>Analyze a public profile or paste a member link.</small></div>
+<form id="quickForm"><input id="quickName" type="text" aria-label="Chess.com username or profile link" placeholder="Chess.com username" autocomplete="off" spellcheck="false"><button class="btn primary">Import games</button></form>
+<button class="btn" type="button" data-act="calcMenu">Advanced training</button>
+<a href="lessons.html" target="_blank" rel="noopener">Lesson library <b>320</b></a></section>
+<main class="wrap" id="main"></main>
+<dialog id="modal"></dialog>
+<div role="status" id="toast"></div>
+<script type="text/plain" id="worker">/*WORKER*/</script>
+<script>/*SOURCE*/</script>
+</body></html>
